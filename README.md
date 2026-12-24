@@ -4,7 +4,7 @@
 
 **Play it here: https://yesin10.github.io/flux-galactica/**
 
-**Or install it on Windows: [download the setup file](https://github.com/YeSiN10/flux-galactica/releases/download/v2.2.0/Flux-Galactica-Setup-2.2.0.exe)** (about 130 MB). It is not code-signed, so Windows asks once: More info, then Run anyway.
+**Or install it on Windows: [download the setup file](https://github.com/YeSiN10/flux-galactica/releases/download/v2.4.1/Flux-Galactica-Setup-2.4.1.exe)** (about 130 MB). It is not code-signed, so Windows asks once: More info, then Run anyway.
 
 A 3D space football game. Seven a side, eight alien clubs, six arenas, a cup with groups and knockouts, penalty shootouts, and online matches with friends.
 
@@ -20,6 +20,8 @@ A 3D space football game. Seven a side, eight alien clubs, six arenas, a cup wit
 | Shoot; tackle | D | ○ / B |
 | Special shot, once it is earned | Shift + D | R1 + ○ / RB + B |
 | Special save, when the prompt appears | Shift | R1 / RB |
+| Skill moves | K, L, N, B, O, J, X, C, Z, Space, 6 to 0 | Right stick, also with L1, R1 or L2 |
+| Celebrations, after your goal | 1 to 9, 0, Shift + 1 to 7 | ✕ ○ □ △, also with L1, R1, L2 or R2 |
 | Switch player | E | L1 / LB |
 | Camera, pause | Tab, 5 or Escape | Share, Options |
 
